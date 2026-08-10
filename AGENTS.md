@@ -20,7 +20,11 @@ s01 event log → s02 persistent workspace → s03 host bridge
 ```bash
 python s01_event_log/code.py
 python s12_self_improving/code.py
-python scripts/verify_all.py
+# scripts/verify_all.py is planned but not yet implemented; use compileall
+# for a syntax-level check of all implemented chapters instead
+python -m compileall -q s01_event_log s02_persistent_workspace s03_host_bridge \
+  s04_subagents s05_agent_messages s06_compaction s07_daemon_recovery \
+  s08_scheduler s09_goals s10_autonomous s11_continual_harness
 ```
 
 No external API keys or third-party packages are required.

@@ -42,7 +42,10 @@ client ─attach/detach─> worker ─owns─> session queue + workspace + child
 ```bash
 python s01_event_log/code.py
 python s12_self_improving/code.py
-python scripts/verify_all.py
+# 语法级验证全部章节（scripts/verify_all.py 尚未实现，暂以 compileall 替代）
+python -m compileall -q s01_event_log s02_persistent_workspace s03_host_bridge \
+  s04_subagents s05_agent_messages s06_compaction s07_daemon_recovery \
+  s08_scheduler s09_goals s10_autonomous s11_continual_harness
 ```
 
 只需要 Python 3.11+ 标准库，不调用真实模型、不需要 API key。
