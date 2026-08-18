@@ -1,6 +1,8 @@
 # Learn Prime Agent — 长运行、自改进 Agent From Scratch
 
-从零用 Python 标准库实现 Prime Agent 最值得学习的两条主线：
+> **English TL;DR:** Rebuild Prime Agent's two most valuable mechanisms from scratch using only the Python standard library (no model API, no API key): (1) **long-running** — sessions, workspace state and goals survive a terminal/context window; (2) **self-improving** — extract evidence from failed trajectories and make small, rollbackable improvements to the supplemental harness. 13 modules (s00–s12, PA 0.1→5.0), each a self-contained mechanism with a `[PASS]` gate. Faithful to upstream PrimeIntellect/prime-agent + the Continual Harness paper.
+
+从零用 Python 标准库实现 Prime Agent 最值得学习的两条主线：：
 
 - **Long-running**：会话、工作状态和目标不依赖一个终端或一个上下文窗口；
 - **Self-improving**：从失败轨迹提取证据，对 supplemental harness 做小步、可回滚改进。
